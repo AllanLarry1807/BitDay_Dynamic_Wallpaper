@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd" >
+  <kcfgfile name=""/>
+
+  <group name="General">
+    <!-- Position -->
+    <entry name="LocationMode" type="Int">
+      <label>Location mode: 0 = automatic (IP geolocation), 1 = manual</label>
+      <default>0</default>
+    </entry>
+    <entry name="Latitude" type="Double">
+      <label>Manual latitude (degrees, north positive)</label>
+      <default>0</default>
+    </entry>
+    <entry name="Longitude" type="Double">
+      <label>Manual longitude (degrees, east positive)</label>
+      <default>0</default>
+    </entry>
+    <entry name="LocationName" type="String">
+      <label>Manual place label</label>
+      <default></default>
+    </entry>
+
+    <!-- Cache of the automatic location (written by the wallpaper only) -->
+    <entry name="CachedLatitude" type="Double">
+      <label>Last automatic latitude</label>
+      <default>0</default>
+    </entry>
+    <entry name="CachedLongitude" type="Double">
+      <label>Last automatic longitude</label>
+      <default>0</default>
+    </entry>
+    <entry name="CachedLocationName" type="String">
+      <label>Last automatic place label</label>
+      <default></default>
+    </entry>
+    <entry name="HasCachedLocation" type="Bool">
+      <label>Whether an automatic location has been cached</label>
+      <default>false</default>
+    </entry>
+
+    <!-- Weather -->
+    <entry name="WeatherEnabled" type="Bool">
+      <label>Use live weather from Open-Meteo</label>
+      <default>true</default>
+    </entry>
+    <entry name="WeatherMode" type="Int">
+      <label>Weather source: 0 = live weather (internet), 1 = manual weather</label>
+      <default>0</default>
+    </entry>
+    <entry name="ManualSkyLevel" type="Int">
+      <label>Manual weather: sky level 1..5 (1 clear, 2 few cirrus, 3 cloudy, 4 very cloudy, 5 overcast). It caps precipitation and storm.</label>
+      <default>1</default>
+      <min>1</min>
+      <max>5</max>
+    </entry>
+    <entry name="ManualPrecipLevel" type="Int">
+      <label>Manual weather: precipitation step 0..4 (none, light, moderate, heavy, drache); max by sky level 0,0,1,2,4</label>
+      <default>0</default>
+      <min>0</min>
+      <max>4</max>
+    </entry>
+    <entry name="ManualPrecipType" type="String">
+      <label>Manual weather: precipitation type (rain, snow, hail)</label>
+      <default>rain</default>
+    </entry>
+    <entry name="ManualWindLevel" type="Int">
+      <label>Manual weather: wind step 0..3 (none, light, moderate, strong)</label>
+      <default>1</default>
+      <min>0</min>
+      <max>3</max>
+    </entry>
+    <entry name="ManualWindFrom" type="String">
+      <label>Manual weather: the wind comes from the east or the west (east, west)</label>
+      <default>west</default>
+    </entry>
+    <entry name="ManualFogLevel" type="Int">
+      <label>Manual weather: fog step 0..4 (none, light, moderate, thick, pea soup)</label>
+      <default>0</default>
+      <min>0</min>
+      <max>4</max>
+    </entry>
+    <entry name="ManualStormLevel" type="Int">
+      <label>Manual weather: storm step 0..2 (none, far, near); max by sky level 0,0,0,1,2</label>
+      <default>0</default>
+      <min>0</min>
+      <max>2</max>
+    </entry>
+
+    <!-- Time and phenomena -->
+    <entry name="ForceTimeEnabled" type="Bool">
+      <label>Force the time of day</label>
+      <default>false</default>
+    </entry>
+    <entry name="ForceTime" type="Int">
+      <label>Forced time, in minutes after local midnight</label>
+      <default>720</default>
+    </entry>
+    <entry name="ForceSeason" type="String">
+      <label>Forced season ("" = automatic, or spring/summer/autumn/winter)</label>
+      <default></default>
+    </entry>
+    <entry name="ForceAurora" type="Bool">
+      <label>Force a polar aurora (visible at night, hidden by clouds)</label>
+      <default>false</default>
+    </entry>
+    <entry name="ForceMeteors" type="Bool">
+      <label>Force a meteor shower (visible at night, hidden by clouds)</label>
+      <default>false</default>
+    </entry>
+
+    <!-- Scenery -->
+    <entry name="ShowVegetation" type="Bool">
+      <label>Show trees and flowers</label>
+      <default>true</default>
+    </entry>
+    <entry name="Animations" type="Bool">
+      <label>Animations (clouds, trees, rain, snow, lightning, wind particles, meteors, aurora)</label>
+      <default>true</default>
+    </entry>
+  </group>
+</kcfg>

@@ -1,0 +1,18 @@
+{
+    "KPackageStructure": "Plasma/Wallpaper",
+    "KPlugin": {
+        "Authors": [
+            { "Name": "AllanLarry1807" },
+            { "Name": "TaylanTatli (original BitDay for Plasma)" }
+        ],
+        "Id": "BitDay",
+        "Name": "BitDay Dynamic Wallpaper",
+        "Description": "Living pixel-art wallpaper: the scene follows the local time, the real sun and moon, the seasons and the live weather (Open-Meteo; clear sky offline). Landscape and portrait.",
+        "Description[fr]": "Fond d'écran pixel art vivant : la scène suit l'heure locale, le vrai soleil et la vraie lune, les saisons et la météo en direct (Open-Meteo ; ciel clair hors ligne). Paysage et portrait.",
+        "Icon": "preferences-desktop-wallpaper",
+        "License": "GPL-3.0",
+        "ServiceTypes": ["Plasma/Wallpaper"],
+        "Version": "4.7",
+        "Website": "https://github.com/AllanLarry1807/BitDay_Dynamic_Wallpaper"
+    }
+}
